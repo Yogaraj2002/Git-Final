@@ -1,4 +1,4 @@
 ## Git
-This is the Third branch.
+This is the First branch.
 ## Git
-Third branch First Commit
+First branch First Commit.
